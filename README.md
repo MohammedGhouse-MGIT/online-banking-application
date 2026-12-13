@@ -21,6 +21,13 @@ A modern online banking experience concept for checking balances, moving money, 
 
 Aurora Bank is a customer-first banking application concept designed to make everyday money tasks simple. A clean dashboard brings account balances, recent activity, and useful actions together, while thoughtful security keeps trust at the center of the experience.
 
+
+<img
+  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmcts6UDzARQKs_iehkg8gWxb5v8rzeH4JpsrWgohzQQ&s=10"
+  alt="Threat intelligence preview"
+  width="600"
+/>
+
 ### Your everyday banking toolkit
 
 | Feature | What it helps you do |
@@ -32,6 +39,13 @@ Aurora Bank is a customer-first banking application concept designed to make eve
 | **Card controls** | Review card activity and manage available controls |
 | **Account alerts** | Stay informed about transactions and important changes |
 | **Security center** | Review sign-in activity and account-protection settings |
+
+
+<img
+  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLojzmm1wFlfgVSibu_pHvCkbPRFRl5IjZBYURcShjaA&s=10"
+  alt="Threat intelligence preview"
+  width="600"
+/>
 
 ## 🎨 Interface direction
 
@@ -86,12 +100,18 @@ aurora-bank/
 └── README.md
 ```
 
+<img
+  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZFJRwcE3ppn5_V_iK4jffcXqMGnPBLdNmJFVvvOlD6g&s=10"
+  alt="Threat intelligence preview"
+  width="600"
+/>
+
 ## 🧭 Product principles
 
 **Clarity. Control. Confidence.** Make balances and activity understandable, explain important actions before customers take them, and give people visible control over their account security and notifications.
 
 <div align="center">
 
-**AURORA BANK** · Everyday money, made easier to understand.
+**online banking** · Everyday money, made easier to understand.
 
 </div>
