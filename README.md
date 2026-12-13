@@ -65,8 +65,7 @@ For a production banking service, document:
 3. Database migrations and development seed data.
 4. Local run commands and test-user instructions.
 5. Deployment, monitoring, and incident-response procedures.
-6. 
-[▶ Watch the project video](https://github.com/OWNER/REPOSITORY/blob/main/project-execution-25mb.mp4)
+   
 
 ## 🛡 Security and privacy
 
